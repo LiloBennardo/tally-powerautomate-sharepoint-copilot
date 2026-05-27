@@ -1,0 +1,23 @@
+{
+  "_comment": "Exporter ce fichier depuis Power Automate : ... → Exporter → Modèle Logic Apps (.json)",
+  "_instructions": [
+    "1. Ouvrir Power Automate",
+    "2. Aller sur 'Mes flux'",
+    "3. Cliquer sur '...' à côté du flow Tally_Candidatures_Formateurs",
+    "4. Exporter → Modèle Logic Apps (.json)",
+    "5. Remplacer ce fichier par le JSON exporté",
+    "6. Remplacer toutes les occurrences de l'URL SharePoint par votre propre URL",
+    "7. Remplacer tous les UUIDs Tally par ceux de votre formulaire (voir config.example.json)"
+  ],
+  "_uuid_placeholders": {
+    "description": "Les UUIDs ci-dessous sont spécifiques à chaque formulaire Tally. Pour trouver les vôtres, activez le webhook, soumettez une réponse test, et consultez l'historique du webhook dans Tally pour voir le JSON complet avec tous les UUIDs.",
+    "how_to_find": [
+      "1. Configurer le webhook dans Tally",
+      "2. Soumettre une candidature test",
+      "3. Aller dans Tally → Integrations → icône historique (🕐)",
+      "4. Copier le JSON de la requête",
+      "5. Identifier les UUIDs dans les champs 'value' et 'options[].id'"
+    ]
+  },
+  "_warning": "Ce fichier est un template vide. Remplacez-le par votre export réel depuis Power Automate."
+}

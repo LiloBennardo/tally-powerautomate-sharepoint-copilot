@@ -1,0 +1,59 @@
+{
+  "tally": {
+    "form_url": "YOUR_TALLY_FORM_URL",
+    "webhook_url": "YOUR_POWER_AUTOMATE_HTTP_TRIGGER_URL"
+  },
+  "sharepoint": {
+    "site_url": "https://VOTRE_TENANT.sharepoint.com/sites/VOTRE_SITE",
+    "list_name": "Candidatures_Formateurs"
+  },
+  "field_uuids": {
+    "civilite": {
+      "monsieur": "YOUR_UUID_MONSIEUR",
+      "madame": "YOUR_UUID_MADAME"
+    },
+    "permis_europeen": {
+      "oui": "YOUR_UUID_OUI",
+      "non": "YOUR_UUID_NON"
+    },
+    "langues": {
+      "luxembourgeois": "YOUR_UUID_LUXEMBOURGEOIS",
+      "francais": "YOUR_UUID_FRANCAIS",
+      "anglais": "YOUR_UUID_ANGLAIS",
+      "allemand": "YOUR_UUID_ALLEMAND"
+    },
+    "domaines": {
+      "entrepreneuriat": "YOUR_UUID_ENTREPRENEURIAT",
+      "organisation": "YOUR_UUID_ORGANISATION",
+      "droit": "YOUR_UUID_DROIT",
+      "comptabilite": "YOUR_UUID_COMPTABILITE",
+      "fiscalite": "YOUR_UUID_FISCALITE",
+      "rh": "YOUR_UUID_RH",
+      "informatique": "YOUR_UUID_INFORMATIQUE",
+      "marketing": "YOUR_UUID_MARKETING",
+      "securite": "YOUR_UUID_SECURITE",
+      "banques": "YOUR_UUID_BANQUES",
+      "fonds": "YOUR_UUID_FONDS",
+      "psf": "YOUR_UUID_PSF",
+      "assurances": "YOUR_UUID_ASSURANCES",
+      "architecture": "YOUR_UUID_ARCHITECTURE",
+      "commerce": "YOUR_UUID_COMMERCE",
+      "culture": "YOUR_UUID_CULTURE",
+      "horeca": "YOUR_UUID_HORECA",
+      "immobilier": "YOUR_UUID_IMMOBILIER",
+      "industrie": "YOUR_UUID_INDUSTRIE",
+      "transport": "YOUR_UUID_TRANSPORT",
+      "dev_personnel": "YOUR_UUID_DEV_PERSONNEL",
+      "achat_vente": "YOUR_UUID_ACHAT_VENTE",
+      "bureautique": "YOUR_UUID_BUREAUTIQUE"
+    },
+    "comment_entendu": {
+      "collegues": "YOUR_UUID_COLLEGUES",
+      "linkedin": "YOUR_UUID_LINKEDIN",
+      "facebook": "YOUR_UUID_FACEBOOK",
+      "twitter": "YOUR_UUID_TWITTER",
+      "instagram": "YOUR_UUID_INSTAGRAM",
+      "medias": "YOUR_UUID_MEDIAS"
+    }
+  }
+}

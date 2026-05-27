@@ -6,7 +6,7 @@
 
 ## 📸 Captures d'écran
 
-![Vue d'ensemble de l'architecture du pipeline d'automatisation](img/2.png)
+![Vue d'ensemble de l'architecture du pipeline d'automatisation](docs/screenshots/architecture.png)
 
 ---
 
@@ -64,7 +64,7 @@ Copilot Studio (agent IA)
 
 ## ⚙️ Flow Power Automate
 
-![Étapes du flow Power Automate : actions Message et création de l'élément SharePoint](img/4.png)
+![Étapes du flow Power Automate : actions Message et création de l'élément SharePoint](docs/screenshots/power_automate_flow.png)
 
 ### Étapes du flow
 
@@ -97,7 +97,7 @@ Copilot Studio (agent IA)
 
 **Liste :** `Candidatures_Formateurs`
 
-![Liste SharePoint Candidatures_Formateurs avec les candidatures reçues](img/3.png)
+![Liste SharePoint Candidatures_Formateurs avec les candidatures reçues](docs/screenshots/sharepoint_list.png)
 
 | Colonne | Type SP | Notes |
 |---|---|---|
@@ -126,7 +126,7 @@ Copilot Studio (agent IA)
 
 ## 🤖 Agent Copilot Studio
 
-![Agent Copilot Studio connecté à la liste SharePoint comme source de connaissance](img/6.png)
+![Agent Copilot Studio connecté à la liste SharePoint comme source de connaissance](docs/screenshots/copilot_agent.png)
 
 L'agent est connecté à la liste SharePoint comme source de connaissance et répond à des questions telles que :
 
